@@ -22,10 +22,13 @@ public class Comentario {
     @JoinColumn(name = "video_id", nullable = false)
     private Video video;
 
-    // PENDIENTE - PRÓXIMAMENTE: columna usuario_id,
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "usuario_id", nullable = false)
+    private Usuario usuario;
 
-    public Comentario(String contenido, Video video) {
+    public Comentario(String contenido, Video video, Usuario usuario) {
         this.contenido = contenido;
         this.video = video;
+        this.usuario = usuario;
     }
 }
