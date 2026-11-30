@@ -9,5 +9,7 @@ public interface ComentarioRepository extends JpaRepository<Comentario, Long> {
 
     List<Comentario> findByVideoId(Long videoId);
 
+    void deleteByVideoId(Long videoId);
+
     // PENDIENTE - PRÓXIMAMENTE: EntityGraph de "usuario"
 }

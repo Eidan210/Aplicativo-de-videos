@@ -39,15 +39,27 @@ public class Video {
     @JoinColumn(name = "categoria_id", nullable = false)
     private Categoria categoria;
 
-    // PENDIENTE - PRÓXIMAMENTE: columna canal_id
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "canal_id", nullable = false)
+    private Canal canal;
 
-    public Video(String titulo, String descripcion, String url, Integer duracion, Visibilidad visibilidad, Categoria categoria) {
+    public Video(String titulo, String descripcion, String url, Integer duracion, Visibilidad visibilidad, Categoria categoria, Canal canal) {
         this.titulo = titulo;
         this.descripcion = descripcion;
         this.url = url;
         this.duracion = duracion;
         this.visibilidad = visibilidad;
         this.vistas = 0L;
+        this.categoria = categoria;
+        this.canal = canal;
+    }
+
+    public void actualizar(String titulo, String descripcion, String url, Integer duracion, Visibilidad visibilidad, Categoria categoria) {
+        this.titulo = titulo;
+        this.descripcion = descripcion;
+        this.url = url;
+        this.duracion = duracion;
+        this.visibilidad = visibilidad;
         this.categoria = categoria;
     }
 }

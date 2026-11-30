@@ -25,8 +25,10 @@ public record VideoRequest(
 
         @NotNull
         @Positive
-        Long categoriaId
+        Long categoriaId,
 
-        // PENDIENTE - PRÓXIMAMENTE: canalId (Canal, Eidan)
+        @NotNull
+        @Positive
+        Long canalId
 ) {
 }

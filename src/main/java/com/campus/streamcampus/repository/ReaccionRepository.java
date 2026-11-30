@@ -8,5 +8,7 @@ public interface ReaccionRepository extends JpaRepository<Reaccion, Long> {
 
     long countByVideoIdAndTipo(Long videoId, TipoReaccion tipo);
 
+    void deleteByVideoId(Long videoId);
+
     // PENDIENTE - PRÓXIMAMENTE: findByUsuarioIdAndVideoId (Usuario, Eidan)
 }
