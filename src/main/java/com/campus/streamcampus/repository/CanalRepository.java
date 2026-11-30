@@ -9,6 +9,8 @@ public interface CanalRepository extends JpaRepository<Canal, Long> {
 
     boolean existsByNombre(String name);
 
+    boolean existsByNombreAndIdNot(String nombre, Long id);
+
     boolean existsByUsuarioId(Long usuarioId);
 
     Optional<Canal> findByUsuarioId (Long usuarioId);
