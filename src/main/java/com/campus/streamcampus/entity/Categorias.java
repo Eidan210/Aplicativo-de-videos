@@ -1,4 +1,4 @@
-package cp.campus.todolist.entity;
+package com.campus.streamcampus.entity;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
