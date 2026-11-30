@@ -20,5 +20,7 @@ public interface VideoRepository extends JpaRepository<Video, Long> {
     @EntityGraph(attributePaths = "categoria")
     List<Video> findByCategoriaId(Long categoriaId);
 
+    boolean existsByCategoriaId(Long categoriaId);
+
     // PENDIENTE - PRÓXIMAMENTE: findByCanalId y "canal" en los EntityGraph (Canal, Eidan)
 }

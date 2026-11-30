@@ -24,4 +24,8 @@ public class Categoria {
     public Categoria(String nombre) {
         this.nombre = nombre;
     }
+
+    public void actualizar(String nombre) {
+        this.nombre = nombre;
+    }
 }
