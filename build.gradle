@@ -25,6 +25,10 @@ dependencies {
 
 	// Base de datos
 	runtimeOnly 'org.postgresql:postgresql'
+	runtimeOnly 'com.mysql:mysql-connector-j'
+
+	// Swagger / OpenAPI (documentación en /swagger-ui.html)
+	implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1'
 
 	// Lombok
 	compileOnly 'org.projectlombok:lombok'
