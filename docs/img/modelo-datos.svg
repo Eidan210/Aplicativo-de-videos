@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" width="1100" height="600" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="1100" height="600" rx="20" fill="#f8fafc"/>
+
+  <g stroke="#94a3b8" stroke-width="2.5" fill="none">
+    <path d="M140 80 C140 20 640 20 640 80"/>
+    <line x1="240" y1="140" x2="290" y2="140"/>
+    <line x1="490" y1="140" x2="540" y2="140"/>
+    <line x1="140" y1="200" x2="140" y2="340"/>
+    <line x1="240" y1="400" x2="290" y2="400"/>
+    <line x1="490" y1="400" x2="540" y2="400" stroke-dasharray="6 5"/>
+    <line x1="640" y1="200" x2="640" y2="340"/>
+    <path d="M980 200 L980 235 L700 235 L700 340"/>
+    <line x1="740" y1="390" x2="820" y2="330"/>
+    <line x1="740" y1="430" x2="820" y2="490"/>
+  </g>
+
+  <g font-size="13" font-weight="700" fill="#e11d48">
+    <text x="390" y="30" text-anchor="middle">1 : 1</text>
+    <text x="252" y="130">1</text><text x="275" y="130">N</text>
+    <text x="502" y="130">N</text><text x="525" y="130">1</text>
+    <text x="148" y="225">1</text><text x="148" y="330">N</text>
+    <text x="252" y="390">1</text><text x="275" y="390">N</text>
+    <text x="502" y="390">N</text><text x="525" y="390">1</text>
+    <text x="648" y="225">1</text><text x="648" y="330">N</text>
+    <text x="988" y="226">1</text><text x="708" y="330">N</text>
+    <text x="790" y="335">1 : N</text>
+    <text x="790" y="490">1 : N</text>
+  </g>
+
+  <g>
+    <rect x="40" y="80" width="200" height="120" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="40" y="80" width="200" height="34" rx="12" fill="#6366f1"/>
+    <text x="140" y="103" fill="#ffffff" font-weight="700" text-anchor="middle">Usuario</text>
+    <text x="56" y="138" fill="#334155">id · nombre</text>
+    <text x="56" y="160" fill="#334155">email · password</text>
+    <text x="56" y="182" fill="#334155">fechaRegistro</text>
+  </g>
+  <g>
+    <rect x="290" y="80" width="200" height="120" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="290" y="80" width="200" height="34" rx="12" fill="#6366f1"/>
+    <text x="390" y="103" fill="#ffffff" font-weight="700" text-anchor="middle">Suscripcion</text>
+    <text x="306" y="138" fill="#334155">id</text>
+    <text x="306" y="160" fill="#334155">usuario · canal</text>
+    <text x="306" y="182" fill="#334155">fechaSuscripcion</text>
+  </g>
+  <g>
+    <rect x="540" y="80" width="200" height="120" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="540" y="80" width="200" height="34" rx="12" fill="#6366f1"/>
+    <text x="640" y="103" fill="#ffffff" font-weight="700" text-anchor="middle">Canal</text>
+    <text x="556" y="138" fill="#334155">id · nombre</text>
+    <text x="556" y="160" fill="#334155">descripcion</text>
+    <text x="556" y="182" fill="#334155">fechaCreacion</text>
+  </g>
+  <g>
+    <rect x="880" y="80" width="200" height="120" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="880" y="80" width="200" height="34" rx="12" fill="#6366f1"/>
+    <text x="980" y="103" fill="#ffffff" font-weight="700" text-anchor="middle">Categoria</text>
+    <text x="896" y="138" fill="#334155">id · nombre</text>
+  </g>
+  <g>
+    <rect x="40" y="340" width="200" height="120" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="40" y="340" width="200" height="34" rx="12" fill="#6366f1"/>
+    <text x="140" y="363" fill="#ffffff" font-weight="700" text-anchor="middle">Playlist</text>
+    <text x="56" y="398" fill="#334155">id · nombre</text>
+    <text x="56" y="420" fill="#334155">descripcion</text>
+    <text x="56" y="442" fill="#334155">fechaCreacion</text>
+  </g>
+  <g>
+    <rect x="290" y="340" width="200" height="120" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="290" y="340" width="200" height="34" rx="12" fill="#6366f1"/>
+    <text x="390" y="363" fill="#ffffff" font-weight="700" text-anchor="middle">PlaylistVideo</text>
+    <text x="306" y="398" fill="#334155">id</text>
+    <text x="306" y="420" fill="#334155">playlist · video</text>
+  </g>
+  <g>
+    <rect x="540" y="340" width="200" height="140" rx="12" fill="#ffffff" stroke="#e11d48" stroke-width="2.5"/>
+    <rect x="540" y="340" width="200" height="34" rx="12" fill="#e11d48"/>
+    <text x="640" y="363" fill="#ffffff" font-weight="700" text-anchor="middle">Video</text>
+    <text x="556" y="398" fill="#334155">id · titulo · url</text>
+    <text x="556" y="420" fill="#334155">descripcion · duracion</text>
+    <text x="556" y="442" fill="#334155">visibilidad · vistas</text>
+    <text x="556" y="464" fill="#334155">canal · categoria</text>
+  </g>
+  <g>
+    <rect x="820" y="270" width="220" height="100" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="820" y="270" width="220" height="34" rx="12" fill="#6366f1"/>
+    <text x="930" y="293" fill="#ffffff" font-weight="700" text-anchor="middle">Comentario</text>
+    <text x="836" y="328" fill="#334155">id · contenido</text>
+    <text x="836" y="350" fill="#334155">video · usuario</text>
+  </g>
+  <g>
+    <rect x="820" y="430" width="220" height="100" rx="12" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="820" y="430" width="220" height="34" rx="12" fill="#6366f1"/>
+    <text x="930" y="453" fill="#ffffff" font-weight="700" text-anchor="middle">Reaccion</text>
+    <text x="836" y="488" fill="#334155">id · tipo (TipoReaccion)</text>
+    <text x="836" y="510" fill="#334155">video · usuario</text>
+  </g>
+
+  <text x="40" y="570" font-size="13" fill="#64748b">Comentario, Reaccion y Playlist también pertenecen a un Usuario (relación N : 1). Línea punteada: relación PlaylistVideo → Video pendiente de implementar.</text>
+</svg>

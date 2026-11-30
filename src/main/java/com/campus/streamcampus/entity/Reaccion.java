@@ -6,7 +6,8 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 
 @Entity
-@Table(name = "reacciones")
+@Table(name = "reacciones",
+        uniqueConstraints = @UniqueConstraint(columnNames = {"usuario_id", "video_id"}))
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
 @Getter
 public class Reaccion {
@@ -23,10 +24,17 @@ public class Reaccion {
     @JoinColumn(name = "video_id", nullable = false)
     private Video video;
 
-    // PENDIENTE - PRÓXIMAMENTE: relación columna usuario_id
+    @ManyToOne(fetch = FetchType.LAZY, optional = false)
+    @JoinColumn(name = "usuario_id", nullable = false)
+    private Usuario usuario;
 
-    public Reaccion(TipoReaccion tipo, Video video) {
+    public Reaccion(TipoReaccion tipo, Video video, Usuario usuario) {
         this.tipo = tipo;
         this.video = video;
+        this.usuario = usuario;
+    }
+
+    public void cambiarTipo(TipoReaccion tipo) {
+        this.tipo = tipo;
     }
 }
