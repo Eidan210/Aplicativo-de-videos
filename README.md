@@ -29,6 +29,11 @@ Canales, videos, comentarios, reacciones, playlists y suscripciones.
 
 ## ¿Qué es StreamCampus?
 
+<img src="docs/assets/features.svg" alt="Usuarios, canales, videos, categorías, comentarios, reacciones, playlists y suscripciones" width="100%"/>
+
+<details>
+<summary><b>Ver la tabla de módulos</b></summary>
+
 StreamCampus es el **backend** de una plataforma de videos para el campus: los usuarios tienen un canal, suben videos, se suscriben a otros canales, comentan, reaccionan y arman playlists.
 
 | Módulo | Qué hace |
@@ -43,6 +48,8 @@ StreamCampus es el **backend** de una plataforma de videos para el campus: los u
 | 🔔 Suscripciones | Suscribirse / desuscribirse de canales |
 
 ---
+
+</details>
 
 ## Importante: el backend debe estar corriendo
 
