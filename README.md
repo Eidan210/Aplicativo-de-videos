@@ -1,21 +1,33 @@
-<p align="center">
+<div align="center">
+
+<a href="https://streamcampus.vercel.app/">
   <img src="docs/img/banner.svg" alt="StreamCampus" width="100%"/>
-</p>
+</a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-25-orange?logo=openjdk" alt="Java 25"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-4.1.2-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-DB-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Gradle-build-02303A?logo=gradle" alt="Gradle"/>
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://streamcampus.vercel.app/"><b>🌐 Ver el frontend: streamcampus.vercel.app</b></a>
-</p>
+[![Frontend](https://img.shields.io/badge/Frontend-en_vivo-4338CA?style=for-the-badge&logo=vercel&logoColor=white)](https://streamcampus.vercel.app/)
+![Java](https://img.shields.io/badge/Java-25-4338CA?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.1.2-4338CA?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-database-4338CA?style=for-the-badge&logo=postgresql&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-build-4338CA?style=for-the-badge&logo=gradle&logoColor=white)
+
+**API REST de streaming de video para el campus.**<br/>
+Canales, videos, comentarios, reacciones, playlists y suscripciones.
+
+[¿Qué es StreamCampus?](#qué-es-streamcampus) ·
+[Arquitectura](#arquitectura) ·
+[Cómo ejecutarlo](#cómo-ejecutarlo) ·
+[Documentación de la API](#documentación-de-la-api) ·
+[Modelo de datos](#modelo-de-datos) ·
+[Estructura del proyecto](#estructura-del-proyecto) ·
+[Flujo de ramas](#flujo-de-ramas)
+
+</div>
 
 ---
 
-## 📺 ¿Qué es StreamCampus?
+## ¿Qué es StreamCampus?
 
 StreamCampus es el **backend** de una plataforma de videos para el campus: los usuarios tienen un canal, suben videos, se suscriben a otros canales, comentan, reaccionan y arman playlists.
 
@@ -32,7 +44,7 @@ StreamCampus es el **backend** de una plataforma de videos para el campus: los u
 
 ---
 
-## ⚠️ Importante: el backend debe estar corriendo
+## Importante: el backend debe estar corriendo
 
 > [!IMPORTANT]
 > El frontend desplegado en **https://streamcampus.vercel.app/** consume esta API en **`http://localhost:8080`**.
@@ -45,7 +57,7 @@ StreamCampus es el **backend** de una plataforma de videos para el campus: los u
 
 ---
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 <p align="center">
   <img src="docs/img/arquitectura.svg" alt="Arquitectura" width="100%"/>
@@ -59,7 +71,7 @@ StreamCampus es el **backend** de una plataforma de videos para el campus: los u
 
 ---
 
-## 🚀 Cómo ejecutarlo
+## Cómo ejecutarlo
 
 ### 1. Requisitos
 
@@ -117,7 +129,7 @@ La API queda en **http://localhost:8080** ✅
 
 ---
 
-## 📖 Documentación de la API
+## Documentación de la API
 
 Con el backend corriendo, abre Swagger UI:
 
@@ -188,7 +200,7 @@ Con el backend corriendo, abre Swagger UI:
 
 ---
 
-## 🗂️ Modelo de datos
+## Modelo de datos
 
 <p align="center">
   <img src="docs/img/modelo-datos.svg" alt="Modelo de datos" width="100%"/>
@@ -196,7 +208,7 @@ Con el backend corriendo, abre Swagger UI:
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```text
 src/main/java/com/campus/streamcampus
@@ -215,7 +227,7 @@ src/main/resources
 
 ---
 
-## 🌿 Flujo de ramas
+## Flujo de ramas
 
 | Rama | Propósito |
 |---|---|
@@ -225,3 +237,8 @@ src/main/resources
 | `feature/*` | Desarrollo de cada funcionalidad |
 
 Commits con [Conventional Commits](https://www.conventionalcommits.org/es/): `feat:`, `fix:`, `docs:`, `chore:`…
+
+<div align="center">
+<br/>
+<sub>Hecho por el equipo de StreamCampus · <a href="https://eidan210.github.io/portafolio-junior/">Portafolio de Eidan210</a></sub>
+</div>
